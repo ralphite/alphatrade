@@ -1,5 +1,7 @@
 {
- "position": "CASH",
- "cash": 8871.97,
- "shares": 0
+ "position": "SVXY",
+ "shares": 172,
+ "entry_px": 51.5758,
+ "cash": 0.94,
+ "entry_date": "2026-12-11"
 }
