@@ -333,3 +333,5 @@
 {"ts": "2026-12-17T21:10:11+00:00", "et_date": "2026-12-17", "kind": "vixy_shadow", "date": "2026-12-17", "in_pos": false, "vix_prev": 23.77, "v3m_prev": 24.51, "vixy_ret_bps": -953.9, "sleeve_ret_bps": 0.0, "qqq_ret_bps": 445.3, "value": 4244.39}
 {"ts": "2026-12-18T21:10:08+00:00", "et_date": "2026-12-18", "kind": "tom_sleeve_mark", "value": 29734.4, "bench": 29735.02}
 {"ts": "2026-12-18T21:10:13+00:00", "et_date": "2026-12-18", "kind": "vixy_shadow", "date": "2026-12-18", "in_pos": false, "vix_prev": 20.38, "v3m_prev": 22.01, "vixy_ret_bps": -508.7, "sleeve_ret_bps": 0.0, "qqq_ret_bps": 157.5, "value": 4244.39}
+{"ts": "2026-12-22T21:10:53+00:00", "et_date": "2026-12-22", "kind": "tom_sleeve_mark", "value": 29363.52, "bench": 29356.65}
+{"ts": "2026-12-22T21:10:59+00:00", "et_date": "2026-12-22", "kind": "vixy_shadow", "date": "2026-12-22", "in_pos": false, "vix_prev": 17.0, "v3m_prev": 19.89, "vixy_ret_bps": 99.1, "sleeve_ret_bps": 0.0, "qqq_ret_bps": -129.8, "value": 4244.39}
