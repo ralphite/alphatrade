@@ -74,3 +74,4 @@
 {"date": "2026-12-18", "in_pos": false, "vix_prev": 20.38, "v3m_prev": 22.01, "vixy_ret_bps": -508.7, "sleeve_ret_bps": 0.0, "qqq_ret_bps": 157.5, "value": 4244.39}
 {"date": "2026-12-22", "in_pos": false, "vix_prev": 17.0, "v3m_prev": 19.89, "vixy_ret_bps": 99.1, "sleeve_ret_bps": 0.0, "qqq_ret_bps": -129.8, "value": 4244.39}
 {"date": "2026-12-23", "in_pos": false, "vix_prev": 17.0, "v3m_prev": 19.89, "vixy_ret_bps": -99.1, "sleeve_ret_bps": 0.0, "qqq_ret_bps": -10.8, "value": 4244.39}
+{"date": "2026-12-24", "in_pos": false, "vix_prev": 15.68, "v3m_prev": 19.16, "vixy_ret_bps": -256.0, "sleeve_ret_bps": 0.0, "qqq_ret_bps": 52.9, "value": 4244.39}

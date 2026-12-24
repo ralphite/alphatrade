@@ -337,3 +337,6 @@
 {"ts": "2026-12-22T21:10:59+00:00", "et_date": "2026-12-22", "kind": "vixy_shadow", "date": "2026-12-22", "in_pos": false, "vix_prev": 17.0, "v3m_prev": 19.89, "vixy_ret_bps": 99.1, "sleeve_ret_bps": 0.0, "qqq_ret_bps": -129.8, "value": 4244.39}
 {"ts": "2026-12-23T21:10:06+00:00", "et_date": "2026-12-23", "kind": "tom_sleeve_mark", "value": 29709.89, "bench": 29710.02}
 {"ts": "2026-12-23T21:10:11+00:00", "et_date": "2026-12-23", "kind": "vixy_shadow", "date": "2026-12-23", "in_pos": false, "vix_prev": 17.0, "v3m_prev": 19.89, "vixy_ret_bps": -99.1, "sleeve_ret_bps": 0.0, "qqq_ret_bps": -10.8, "value": 4244.39}
+{"ts": "2026-12-24T21:10:06+00:00", "et_date": "2026-12-24", "kind": "tom_sleeve_mark", "value": 29865.12, "bench": 29868.39}
+{"ts": "2026-12-24T21:10:07+00:00", "et_date": "2026-12-24", "kind": "ief_sleeve_buy", "position": "IEF", "shares": 217, "entry_px": 90.7481, "cash": 89.56, "entry_date": "2026-12-24"}
+{"ts": "2026-12-24T21:10:12+00:00", "et_date": "2026-12-24", "kind": "vixy_shadow", "date": "2026-12-24", "in_pos": false, "vix_prev": 15.68, "v3m_prev": 19.16, "vixy_ret_bps": -256.0, "sleeve_ret_bps": 0.0, "qqq_ret_bps": 52.9, "value": 4244.39}
